@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name        = 'octoauth'
-  s.version     = '2.0.3'
+  s.version     = ENV.fetch('GEM_VERSION', '0.0.0.dev').delete_prefix('v')
 
   s.required_ruby_version = '>= 2.6'
 
@@ -17,8 +17,6 @@ Gem::Specification.new do |s|
   s.add_dependency 'userinput', '~> 1.0.2'
 
   s.add_development_dependency 'goodcop', '~> 0.9.9'
-  s.add_development_dependency 'vcr', '~> 6.3.1'
-  s.add_development_dependency 'webmock', '~> 3.25.1'
 
   s.metadata['rubygems_mfa_required'] = 'true'
 end
