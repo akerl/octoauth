@@ -114,6 +114,7 @@ end
 
 ##
 # Add .subset to Hash for selecting a subhash
+# rubocop:disable-next Style/OneClassPerFile
 class Hash
   def subset(*keys)
     select { |k| keys.include? k }
